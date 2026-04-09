@@ -1,0 +1,39 @@
+<h3>Khảo sát dịch vụ khách hàng</h3>
+<form>
+  <p>
+    <label for="age">Độ tuổi của bạn:</label>
+    <input type="number" id="age" name="age" />
+  </p>
+
+  <fieldset>
+    <legend>Giới tính của bạn là gì?</legend>
+    <input type="radio" id="male" name="gender" value="nam" />
+    <label for="male">Nam</label>
+    <input type="radio" id="female" name="gender" value="nu" />
+    <label for="female">Nữ</label>
+    <input type="radio" id="other" name="gender" value="khac" checked />
+    <label for="other">Khác</label>
+  </fieldset>
+
+  <fieldset>
+    <legend>Dịch vụ bạn đang quan tâm (có thể chọn nhiều):</legend>
+    <input type="checkbox" id="sv1" name="service" value="website" checked />
+    <label for="sv1">Website</label>
+    <input type="checkbox" id="sv2" name="service" value="mobile" />
+    <label for="sv2">Mobile App</label>
+    <input type="checkbox" id="sv3" name="service" value="marketing" />
+    <label for="sv3">Marketing</label>
+  </fieldset>
+
+  <p>
+    <label for="country">Quốc gia đang sinh sống:</label>
+    <select id="country" name="country">
+      <option value="">-- Vui lòng chọn --</option>
+      <option value="vn">Việt Nam</option>
+      <option value="jp">Nhật Bản</option>
+      <option value="us">Hoa Kỳ</option>
+    </select>
+  </p>
+
+  <button type="submit">Gửi thông tin</button>
+</form>

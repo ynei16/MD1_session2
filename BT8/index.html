@@ -1,0 +1,27 @@
+<h3>Đăng Ký Đặt Vé Sự Kiện Âm Nhạc</h3>
+<form>
+  <p>
+    <label for="name">Họ và tên:</label>
+    <input
+      type="text"
+      id="name"
+      required
+      minlength="3"
+      maxlength="50"
+      placeholder="Nhập họ và tên..."
+    />
+  </p>
+  <p>
+    <label for="quantity">Số lượng vé:</label>
+    <input type="number" id="quantity" min="1" max="5" value="1" />
+  </p>
+  <p>
+    <label for="vip">Mã vé VIP (Đã cấp sẵn):</label>
+    <input type="text" id="vip" value="MUSIC-VIP-2026" readonly />
+  </p>
+  <p>
+    <label for="discount">Mã giảm giá nội bộ:</label>
+    <input type="text" id="discount" value="NOT-ELIGIBLE" disabled />
+  </p>
+  <button type="submit">Xác nhận đặt vé</button>
+</form>

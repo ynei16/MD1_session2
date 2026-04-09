@@ -1,0 +1,25 @@
+<h3>Nộp hồ sơ ứng tuyển</h3>
+<form action="#" method="POST" enctype="multipart/form-data">
+  <fieldset>
+    <legend>Thông tin liên hệ</legend>
+    <label for="job_name">Họ và tên:</label>
+    <input type="text" id="job_name" />
+    <br /><br />
+    <label for="job_phone">Số điện thoại:</label>
+    <input
+      type="tel"
+      id="job_phone"
+      pattern="0[1-9][0-9]{8}"
+      placeholder="0912345678"
+    />
+  </fieldset>
+
+  <fieldset>
+    <legend>Hồ sơ đính kèm</legend>
+    <label for="cv">Tải lên CV (Định dạng PDF/Word):</label>
+    <input type="file" id="cv" name="cv" accept=".pdf,.doc,.docx" />
+  </fieldset>
+
+  <br />
+  <button type="submit">Nộp hồ sơ</button>
+</form>
